@@ -3,14 +3,14 @@
 * {
     margin: 0;
     padding: 0;
-     box-sizing: border-box;
+    box-sizing: border-box;
     font-family: "Poppins", sans-serif;
 }
 
 .header {
     min-height: 100vh;
     width: 100%;
-    background-image: linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)), url(images/banner.png);
+    background-image: linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)), url(https://res.cloudinary.com/dp9n2ybat/image/upload/v1781628794/banner_sbuken.png);
     background-position: center;
     background-size: cover;
     position: relative;
@@ -104,57 +104,63 @@ nav .fa {
 
 /* course section css starts from here  */
 
-.courses h1{
+.courses h1 {
     font-size: 46px;
     font-weight: 700;
 }
-p{color: gray;
+
+p {
+    color: gray;
     font-size: 19px;
     font-weight: 300;
     line-height: 22px;
     padding: 10px;
 }
 
- /* cards adjustment of course section  */
- .fline{
+/* cards adjustment of course section  */
+.fline {
     margin-top: 5%;
     display: flex;
     justify-content: space-between;
- }
- .course-col{
+}
+
+.course-col {
     flex-basis: 31%;
-    background:#fff3f3;
+    background: #fff3f3;
     border-radius: 12px;
     margin-bottom: 5%;
-    padding: 20px 12px; 
-    transition: 0.3s;  
- }
- .course-col:hover{
+    padding: 20px 12px;
+    transition: 0.3s;
+}
+
+.course-col:hover {
     box-shadow: 0 0 20px 0px rgba(0, 0, 0, 0.2);
- }   
- h3{
+}
+
+h3 {
     text-align: center;
     font-weight: 700;
     margin: 8px 0;
- }
+}
 
- /* campus section sarts from here  */
+/* campus section sarts from here  */
 
- .card{
+.card {
     flex-basis: 30%;
     border-radius: 10px;
     margin-bottom: 30px;
     position: relative;
     overflow: hidden;
- }
+}
 
- .card img{
+.card img {
     width: 100%;
     display: block;
     border-radius: 10px;
     transition: 0.5s;
- }
- .des{
+}
+
+.des {
     background: transparent;
     height: 100%;
     width: 100%;
@@ -163,12 +169,13 @@ p{color: gray;
     left: 0;
     transition: 0.5s;
     cursor: pointer;
- }
-.des:hover{
-    background: rgba(226,0,0,0.7);
 }
 
-.des h3{
+.des:hover {
+    background: rgba(226, 0, 0, 0.7);
+}
+
+.des h3 {
     width: 100%;
     font-weight: 500;
     color: #fff;
@@ -180,93 +187,110 @@ p{color: gray;
     opacity: 0;
     transition: 0.5s;
 }
-.des:hover h3{
+
+.des:hover h3 {
     bottom: 50%;
     opacity: 1;
 }
-.card p{
+
+.card p {
     font-size: 12px;
 
 }
 
 /* testimonials section starts from here  */
 
-.test{
-    flex-basis:44%;
-    background:#fff3f3;
-    padding:20px 12px;
+.test {
+    flex-basis: 44%;
+    background: #fff3f3;
+    padding: 20px 12px;
     transition: 0.3s;
     text-align: left;
     display: flex;
 }
-.test img{
+
+.test img {
     height: 60px;
     width: 60px;
     margin-left: 5px;
     margin-right: 30px;
     border-radius: 50%;
 }
-.test p{
+
+.test p {
     padding: 0;
     font-size: 12px;
 }
- .test h3{
+
+.test h3 {
     margin-top: 15px;
     font-size: 16px;
-    text-align:left ;
- }
- .test i {
+    text-align: left;
+}
+
+.test i {
     color: #f44369;
     margin-top: 5px;
- }
- /* cta section starts from here  */
- .cta{
-    margin:100px auto;
-    width:80%;
-    background-image:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url(images/banner2.jpg);
+}
+
+/* cta section starts from here  */
+.cta {
+    margin: 100px auto;
+    width: 80%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(https://res.cloudinary.com/dp9n2ybat/image/upload/v1781628791/banner2_g9hxzg.jpg);
     background-position: center;
     background-size: cover;
     border-radius: 10px;
     text-align: center;
     padding: 100px 0;
- }
- .cta h1{
+}
+
+.cta h1 {
     color: #fff;
     margin-bottom: 40px;
     font-size: 26px;
     font-weight: 600;
- }
- /* footer setion starts from here  */
- .footer{
-    width:100%;
+}
+
+/* footer setion starts from here  */
+.footer {
+    width: 100%;
     text-align: center;
     padding: 30px 0;
- }
- .footer h4{
-    margin-bottom: 25px;
-    font-weight: 600;  
- }
+}
 
- .icons .fa-brands{
-    color:#f44369;
+.footer h4 {
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.icons .fa-brands {
+    color: #f44369;
     margin: 0 13px;
     cursor: pointer;
     padding: 18px 0;
     font-size: 23px;
- }
+}
 
- /* center text code off approx all  */
- .courses,.campus,.facilities,.testimonials,.Blog,.location,.contact{
-    width:80%;
+/* center text code off approx all  */
+.courses,
+.campus,
+.facilities,
+.testimonials,
+.Blog,
+.location,
+.contact {
+    width: 80%;
     margin: auto;
     text-align: center;
     padding-top: 110px;
 }
- 
- /* responsive designs starts from here  */
+
+/* responsive designs starts from here  */
 
 
 @media(max-width:700px) {
+
     /* responsive header section  */
     .hero-text h1 {
         font-size: 26px;
@@ -298,101 +322,116 @@ p{color: gray;
     }
 
     /* course section starts from here  */
-    .fline{
+    .fline {
         flex-direction: column;
     }
 
     /* cta section response here  */
-     .cta h1{
-    font-size: 20px;
- }
- .sub-header h1{
-    font-size: 24px;
- }
+    .cta h1 {
+        font-size: 20px;
+    }
+
+    .sub-header h1 {
+        font-size: 24px;
+    }
 
 }
 
 /* ///////////////////////////////////////////////////////////////////////////////////////////////// */
 /* about.html codes starts from here  */
 /* //////////////////////////////////////////////////////////////////////////////////////////////// */
-.sub-header{
+.sub-header {
     height: 50vh;
     width: 100%;
-    background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url(images/background.jpg);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(https://res.cloudinary.com/dp9n2ybat/image/upload/v1781628792/background_eyr2tc.jpg);
     background-position: center;
     background-size: cover;
     position: relative;
     text-align: center;
     color: white;
 }
-.sub-header h1{
+
+.sub-header h1 {
     margin-top: 65px;
 }
-.about-us{
+
+.about-us {
     width: 80%;
     margin: auto;
     padding-top: 80px;
-    padding-bottom:50px;
+    padding-bottom: 50px;
 }
-.abou{
+
+.abou {
     flex-basis: 48%;
     padding: 30px 2px;
 }
-.about img{
+
+.about img {
     width: 100%;
 }
-.about h1{
+
+.about h1 {
     padding-top: 0;
 }
-.about p{
+
+.about p {
     padding: 15px 0;
 }
-.c-btn{
-    border: 1px solid rgb(211,41,41);
+
+.c-btn {
+    border: 1px solid rgb(211, 41, 41);
     background: transparent;
     color: rgb(211, 41, 41);
     margin-bottom: 13px;
-    
+
 }
-.c-btn:hover{
+
+.c-btn:hover {
     border: 2px solid gray;
-    color:white;
+    color: white;
 }
 
 /* ///////////////////////////////////////////////////////////////////////////////////////////////// */
 /* Blog.html codes starts from here  */
 /* //////////////////////////////////////////////////////////////////////////////////////////////// */
 
-.Blog-Left{
+.Blog-Left {
     flex-basis: 65%;
     text-align: left;
-    
+
 }
-.Blog-Left img{
+
+.Blog-Left img {
     width: 100%;
     border-radius: 10px;
 }
-.Blog-Left p{
+
+.Blog-Left p {
     font-size: 15px;
 }
-.Blog-Left h2{
-    color:black;
+
+.Blog-Left h2 {
+    color: black;
     font-weight: 600;
     margin: 30px 0;
     font-size: 26px;
 }
-.Blog-Right{
+
+.Blog-Right {
     flex-basis: 30%;
 }
-.Blog-Right h3{
+
+.Blog-Right h3 {
     background: rgb(211, 41, 41);
-    color:white;
+    color: white;
     padding: 10px 0;
     font-size: 16px;
     margin-bottom: 4px;
     text-align: center;
 }
-.Blog-Right div{
+
+.Blog-Right div {
     display: flex;
     justify-content: space-between;
     padding: 18px;
@@ -404,62 +443,71 @@ p{color: gray;
 
 
 /* comments section starts from here  */
-.comment{
-    border:1px solid black;
+.comment {
+    border: 1px solid black;
     margin: 50px 0;
     padding: 10px 12px;
 }
-.comment h3{
+
+.comment h3 {
     text-align: left;
 }
-.comment input,.comment textarea{
+
+.comment input,
+.comment textarea {
     width: 100%;
     padding: 10px;
     margin: 10px 0;
     box-sizing: border-box;
-    border:none;
+    border: none;
     outline: none;
     background: #ddb9b9;
-    
+
 }
-.comment button{
-   margin: 10px 0;
+
+.comment button {
+    margin: 10px 0;
 }
 
 /* contact section starts from here  */
-.location iframe{
-    width:100%;
-    
+.location iframe {
+    width: 100%;
+
 }
 
-.contact-col{
+.contact-col {
     flex-basis: 48%;
     margin-bottom: 5px;
     text-align: left;
 }
-.contact-col div{
+
+.contact-col div {
     display: flex;
     align-items: center;
     margin: 13px 0;
 }
-.contact-col div .fa{
+
+.contact-col div .fa {
     font-size: 28px;
     color: #f44369;
     margin: 10px;
     margin-right: 30px;
 }
-.contact-col div h5{
+
+.contact-col div h5 {
     font-size: 20px;
     font-weight: 400;
     color: #555;
 }
-.contact-col div p{
-   font-size: 15px;
+
+.contact-col div p {
+    font-size: 15px;
 }
 
 
 /* form of contact  */
-.contact-col input,.contact-col textarea{
+.contact-col input,
+.contact-col textarea {
     width: 100%;
     padding: 15px;
     margin: 10px 0;
